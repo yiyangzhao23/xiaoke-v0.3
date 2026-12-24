@@ -1,0 +1,37 @@
+[
+  {
+    "name": "x-asr-zh-en-2026-06-03",
+    "kind": "transducer",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-x-asr-zipformer-transducer-zh-en-int8-2026-06-03.tar.bz2",
+    "sha256": "7592d1a1e9bc1e034c39fbaab9b0db8af46429d95d64c6e2a69593934af10e9c",
+    "size": 136902463,
+    "files": {
+      "encoder": {
+        "name": "encoder-epoch-99-avg-1.int8.onnx",
+        "size": 161015628
+      },
+      "decoder": { "name": "decoder-epoch-99-avg-1.onnx", "size": 11309084 },
+      "joiner": { "name": "joiner-epoch-99-avg-1.int8.onnx", "size": 2581422 },
+      "tokens": { "name": "tokens.txt", "size": 59240 }
+    },
+    "licence": "x-asr.txt",
+    "note": [
+      "X-ASR by Gilgamesh-J, Apache-2.0, as sherpa-onnx publishes it. The archive brings no licence text, so it is put beside the files.",
+      "It hears short sentences and speech in a noisy room better than fun-asr-nano, and can be told names to expect. Its list has no kana and no hangul."
+    ]
+  },
+  {
+    "name": "fun-asr-nano-2025-12-17",
+    "kind": "senseVoice",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-sense-voice-funasr-nano-int8-2025-12-17.tar.bz2",
+    "sha256": "257936ea9a64cbe33200274e6367fc26d373ff6ca58b996b15108ffd6b9f6148",
+    "size": 187693225,
+    "files": {
+      "model": { "name": "model.int8.onnx", "size": 263531902 },
+      "tokens": { "name": "tokens.txt", "size": 939815 }
+    },
+    "note": [
+      "Fun-ASR-Nano's recognizer as sherpa-onnx publishes it. The weights are FunAudioLLM's, under Apache 2.0. It cannot be told names to expect."
+    ]
+  }
+]

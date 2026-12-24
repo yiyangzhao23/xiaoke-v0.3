@@ -1,0 +1,8 @@
+/* For who has asked the system for less movement. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    transition: none !important;
+  }
+}

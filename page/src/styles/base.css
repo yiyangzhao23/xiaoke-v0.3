@@ -1,0 +1,42 @@
+/* What holds for the whole page, before any part of it: the text, the
+   window, and how the focus of the keyboard is shown. */
+:root {
+  color-scheme: dark;
+  font: 16px/1.6 var(--ui);
+  background: var(--night);
+  color: var(--silk);
+}
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+body {
+  margin: 0;
+}
+#app {
+  position: relative;
+  height: 100dvh;
+  min-height: 420px;
+  overflow: hidden;
+}
+h1,
+h2,
+p,
+ol,
+ul,
+figure {
+  margin: 0;
+}
+p,
+li {
+  text-wrap: pretty;
+}
+h1:focus {
+  outline: none;
+}
+:focus-visible {
+  outline: 3px solid var(--wing);
+  outline-offset: 3px;
+}

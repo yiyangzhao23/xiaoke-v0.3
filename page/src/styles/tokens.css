@@ -1,0 +1,13 @@
+/* The colours and the two typefaces that the other files use by name. The few
+   other colours stand where they are used. */
+:root {
+  --night: #0f1220;
+  --shade: rgba(20, 23, 41, 0.84);
+  --silk: #e8eaf2;
+  --silk-dim: #b4b9d2;
+  --ink: #12152a;
+  --wing: #d3dd58; /* the yellow-green of her butterflies: the main action */
+  --eye: #ff9b86; /* the red of her eyes: something needs attention */
+  --ui: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+  --voice: "Songti SC", "STSong", "Noto Serif SC", serif;
+}

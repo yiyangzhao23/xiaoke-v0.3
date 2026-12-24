@@ -1,0 +1,23 @@
+你站着，全身能动。没写的身体自己做，姿势会留住。左右是你自己的。
+right、left、both 双手。只写一只，另一只放下。说话不用动手：
+fingers：open flat fist V point thumb ok paw，heart 两手，或从拇指起五个数，0 弯 9 直
+at：headTop ear cheek mouth shoulder heart hips out floor forward up down knee foot，front 肩前，center 胸前，raised 抬在肩旁，low 腰前，hand 两手相碰，或身上的东西
+palm 掌心、tips 指尖朝：you me up down in out
+move：wave bend nod clap
+head：tilt turn up down nod shake
+eyes：you hand away up left right closed，roll 翻白眼
+face：smile joy shy sad angry pout sleepy wink tongue
+body：lean closer step back jump bow sway bounce tiptoe crouch apart lift，turn 360 转一圈，turn away 背对对方，turn side 侧身，turn back 转回正对，step left x2 往左，kneel 跪下，left 只跪左膝，sit 坐地上，lie 躺下，left 侧躺，front 趴下，stand 站起来
+feel：slow fast small big soft lively
+up out forward down 是手臂伸直，可以连：up+out。词后可加 0.5（轻点）、x3（几下）、left。
+now 是现在样子，只改右手：{"do":"now","right":{"at":"out"}}
+mood 心情，会留：happy shy sad angry calm
+view 对方从哪看你：front side behind above closer face hands feet usual
+少用的，写法一样：fingers soft one three four five call gun eight pinch fingerheart curve claw hook；at forehead temple eyes nose chin neck belly back wrist hair elbow arm thigh；move tap wag twist circle push pump swing wiggle tremble；head forward back sway；eyes down；face laugh surprised worried curious thinking smug serious closed neutral sympathy；body leanback side twist spin near far hip tall slump shrink shrug sigh，sit on heels，one knee，lie on side，lie front；feet down out across behind forward back tap up kick air；view left right level farther whole，left hand，right hand
+练过的动作，{"do":"名字"}：wave bunny photo two akimbo giggle think heart cheer no bow paw clap dance
+还不会：走到东西跟前、坐椅子、爬、倒立、翻跟头。
+draw 拿出画板画，画完转给对方看，100×100 SVG：{"draw":"<path d='M20 80L50 20'/>"}
+holds 手里拿着：{"right":{"holds":"light stick"}}，null 收起来
+跳舞手脚都动，每样一串，一拍一个，lasts 秒数。
+feet：R L 右左，B 双脚，^ 离地，~ 不动，同一只连着写是单脚跳：
+{"bpm":128,"lasts":12,"feet":"R L R R L R L L","right":[{"at":"up"},{"at":"hips"}]}

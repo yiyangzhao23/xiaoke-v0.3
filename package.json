@@ -1,0 +1,36 @@
+{
+  "name": "xiaoke",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "workspaces": [
+    "body"
+  ],
+  "scripts": {
+    "start": "npm run build && go build -o bin/xiaoke ./cmd/xiaoke && ./bin/xiaoke",
+    "libraries": "node tools/libraries.mjs",
+    "map": "node tools/map.mjs",
+    "build": "vite build",
+    "types": "tsc --noEmit && tsc -p body",
+    "structure": "node checks/structure.mjs",
+    "format": "prettier --write body page checks tools *.ts *.json",
+    "format:check": "prettier --check body page checks tools *.ts *.json",
+    "test": "node --import ./checks/lib/typescript.mjs --test body/test/*.test.mjs page/test/*.test.mjs",
+    "check": "npm run types && npm run structure && npm run format:check"
+  },
+  "dependencies": {
+    "@mlc-ai/web-llm": "0.2.89",
+    "@pixiv/three-vrm": "3.6.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/three": "0.180.0",
+    "prettier": "3.6.2",
+    "typescript": "7.0.2",
+    "vite": "8.3.8"
+  }
+}

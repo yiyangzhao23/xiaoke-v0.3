@@ -1,0 +1,55 @@
+{
+  "front": { "side": 0, "also": ["from the front"], "zh": "从正面看" },
+  "side": {
+    "side": 90,
+    "either": true,
+    "also": ["from the side", "profile"],
+    "zh": "从侧面看"
+  },
+  "left": {
+    "side": 90,
+    "also": ["left side", "from the left", "from my left"],
+    "zh": "从你的左边看",
+    "rare": true
+  },
+  "right": {
+    "side": -90,
+    "also": ["right side", "from the right", "from my right"],
+    "zh": "从你的右边看",
+    "rare": true
+  },
+  "behind": {
+    "side": 180,
+    "also": ["back", "from behind", "from the back"],
+    "zh": "从背后看"
+  },
+  "above": { "up": 45, "also": ["from above", "top"], "zh": "从上面看" },
+  "level": { "up": 0, "zh": "平着看", "rare": true },
+  "closer": {
+    "near": 1,
+    "also": ["near", "nearer", "zoom in", "in"],
+    "zh": "近一点"
+  },
+  "farther": {
+    "near": -1,
+    "also": ["far", "further", "away", "zoom out", "out"],
+    "zh": "远一点",
+    "rare": true
+  },
+  "face": { "at": "face", "also": ["head"], "zh": "看你的脸" },
+  "hands": { "at": "hands", "also": ["hand", "both hands"], "zh": "看你的手" },
+  "left hand": { "at": "left", "zh": "看你的左手", "rare": true },
+  "right hand": { "at": "right", "zh": "看你的右手", "rare": true },
+  "feet": { "at": "feet", "also": ["foot", "shoes"], "zh": "看你的脚" },
+  "whole": {
+    "at": "whole",
+    "also": ["all", "whole body", "full"],
+    "zh": "看全身",
+    "rare": true
+  },
+  "usual": {
+    "usual": true,
+    "also": ["reset", "normal", "default", "as before"],
+    "zh": "像平时那样看"
+  }
+}

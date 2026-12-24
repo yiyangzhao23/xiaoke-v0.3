@@ -1,0 +1,1465 @@
+{
+  "cannot": ["走到东西跟前", "坐椅子", "爬", "倒立", "翻跟头"],
+  "about": "Her body language. Every word is a name for numbers: the model may write the word or the numbers. Hands are described for either side; 'in' is towards the middle of her body. Places are in shoulder widths from the middle between her shoulders: [to that hand's side, up, forward]. Places on the head are in head units (from her neck to her eyes) and move with her head: from between her eyes, from her lips, or from her chin. Places on the arm are directions from that shoulder, and their length is how far the arm is stretched: 1 is straight. Places on the hand are parts of the other hand. What is marked sign is made to be seen, and is shown from near enough. The page for the model is made from this file; words marked rare are only in what it can ask for. limits is as far as a body goes, whatever number is written.",
+  "fingers": {
+    "open": {
+      "digits": "99999",
+      "fan": 1,
+      "zh": "张开"
+    },
+    "flat": {
+      "digits": "99999",
+      "fan": 0,
+      "also": ["straight"],
+      "zh": "并拢"
+    },
+    "soft": {
+      "digits": "76655",
+      "fan": 0.3,
+      "also": ["relaxed"],
+      "zh": "放松",
+      "rare": true
+    },
+    "fist": {
+      "digits": "00000",
+      "fan": 0,
+      "touch": "knuckles",
+      "zh": "拳",
+      "also": ["0", "zero", "10", "ten"]
+    },
+    "V": {
+      "digits": "09900",
+      "fan": 1.1,
+      "sign": true,
+      "also": ["two", "peace", "victory", "scissors", "2"],
+      "zh": "比2"
+    },
+    "point": {
+      "digits": "09000",
+      "fan": 0,
+      "touch": "tip",
+      "also": ["index"],
+      "zh": "食指"
+    },
+    "one": {
+      "digits": "09000",
+      "fan": 0,
+      "sign": true,
+      "also": ["1"],
+      "zh": "一",
+      "rare": true
+    },
+    "three": {
+      "digits": "09990",
+      "fan": 0.7,
+      "sign": true,
+      "zh": "三",
+      "rare": true,
+      "also": ["3"]
+    },
+    "four": {
+      "digits": "09999",
+      "fan": 0.8,
+      "sign": true,
+      "zh": "四",
+      "rare": true,
+      "also": ["4"]
+    },
+    "five": {
+      "digits": "99999",
+      "fan": 1,
+      "sign": true,
+      "also": ["5"],
+      "zh": "五",
+      "rare": true
+    },
+    "thumb": {
+      "digits": "90000",
+      "fan": 0,
+      "sign": true,
+      "tips": "in+you+up",
+      "palm": "in+me",
+      "also": ["thumbsup", "like"],
+      "zh": "竖拇指"
+    },
+    "call": {
+      "digits": "90009",
+      "fan": 1,
+      "sign": true,
+      "also": ["six", "phone", "6"],
+      "zh": "六、打电话",
+      "rare": true
+    },
+    "gun": {
+      "digits": "99000",
+      "fan": 0.6,
+      "also": ["pistol"],
+      "zh": "八、手枪",
+      "rare": true
+    },
+    "eight": {
+      "digits": "99000",
+      "fan": 0.6,
+      "sign": true,
+      "also": ["8"],
+      "zh": "八",
+      "rare": true
+    },
+    "ok": {
+      "digits": "34999",
+      "fan": 0.9,
+      "pinch": 1,
+      "sign": true,
+      "zh": "好"
+    },
+    "pinch": {
+      "digits": "34433",
+      "fan": 0,
+      "pinch": 1,
+      "touch": "tip",
+      "zh": "捏",
+      "rare": true,
+      "also": ["7", "seven"]
+    },
+    "fingerheart": {
+      "digits": "34000",
+      "fan": 0,
+      "pinch": 0.75,
+      "sign": true,
+      "also": [],
+      "zh": "一只手的指尖比心",
+      "rare": true
+    },
+    "curve": {
+      "digits": "75555",
+      "fan": 0,
+      "also": ["cup", "halfheart"],
+      "zh": "弯成弧",
+      "hook": 0.35,
+      "opposed": 1,
+      "rare": true,
+      "touch": "tip"
+    },
+    "claw": {
+      "digits": "54444",
+      "fan": 1,
+      "zh": "爪",
+      "hook": 0.8,
+      "rare": true
+    },
+    "paw": {
+      "digits": "32222",
+      "fan": 0,
+      "sign": true,
+      "also": ["cat"],
+      "zh": "猫爪",
+      "hook": 1
+    },
+    "hook": {
+      "digits": "04000",
+      "hook": 1,
+      "fan": 0,
+      "sign": true,
+      "also": ["9", "nine"],
+      "zh": "九、勾手指",
+      "rare": true
+    },
+    "heart": {
+      "digits": "75555",
+      "fan": 0,
+      "hook": 0.35,
+      "opposed": 1,
+      "touch": "tip",
+      "at": "hand",
+      "also": ["handheart", "hearthands"],
+      "zh": "两手合成的心",
+      "say": "两手"
+    }
+  },
+  "at": {
+    "headTop": {
+      "on": "crown",
+      "at": [0.85, -0.2, 0.62],
+      "palm": "you",
+      "tips": "up",
+      "also": ["abovehead", "overhead", "hat"],
+      "zh": "头顶"
+    },
+    "forehead": {
+      "on": "head",
+      "at": [0.2, 0.55, 0.78],
+      "palm": "me",
+      "tips": "in+up",
+      "also": ["brow", "brows"],
+      "zh": "额头",
+      "rare": true
+    },
+    "temple": {
+      "on": "head",
+      "at": [0.62, 0.32, 0.42],
+      "palm": "down+you",
+      "tips": "in+up",
+      "touch": "tip",
+      "zh": "太阳穴",
+      "also": ["head"],
+      "rare": true
+    },
+    "eyes": {
+      "on": "head",
+      "at": [0.1, -0.02, 0.9],
+      "palm": "me",
+      "tips": "in+up",
+      "also": ["eye"],
+      "zh": "眼前",
+      "touch": "fingers",
+      "sign": [1.05, -0.32, 0.8],
+      "rare": true
+    },
+    "ear": {
+      "on": "head",
+      "at": [0.8, -0.05, 0.05],
+      "palm": "in",
+      "tips": "up",
+      "zh": "耳边",
+      "sign": [1.15, 0.15, 0.55],
+      "also": ["ears"]
+    },
+    "cheek": {
+      "on": "mouth",
+      "at": [0.36, 0.08, -0.18],
+      "palm": "in+me",
+      "tips": "up",
+      "also": ["face"],
+      "zh": "脸边",
+      "sign": [1.05, -0.05, 0.8]
+    },
+    "nose": {
+      "on": "mouth",
+      "at": [0.02, 0.17, 0.06],
+      "palm": "in+me",
+      "tips": "up+in",
+      "zh": "鼻子",
+      "rare": true,
+      "sign": [1.02, 0.12, 0.78]
+    },
+    "mouth": {
+      "on": "mouth",
+      "at": [0, 0, 0.06],
+      "palm": "me",
+      "tips": "in+up",
+      "also": ["lips"],
+      "zh": "嘴前",
+      "touch": "fingers",
+      "sign": [1.0, -0.15, 0.8]
+    },
+    "chin": {
+      "on": "chin",
+      "at": [0.06, 0.0, 0.03],
+      "palm": "me",
+      "tips": "up+in",
+      "zh": "下巴",
+      "sign": [0.95, -0.1, 0.8],
+      "rare": true
+    },
+    "neck": {
+      "on": "chest",
+      "at": [0.1, 0.18, 0.45],
+      "palm": "me",
+      "tips": "in+up",
+      "zh": "脖子",
+      "rare": true,
+      "also": ["throat"]
+    },
+    "shoulder": {
+      "on": "chest",
+      "at": [0.72, 0.02, 0.62],
+      "palm": "me",
+      "tips": "up+in",
+      "zh": "肩膀",
+      "elbow": [0.55, -0.65, -0.53],
+      "also": ["shoulders"]
+    },
+    "heart": {
+      "on": "chest",
+      "at": [0.05, -0.5, 0.85],
+      "palm": "me",
+      "tips": "in+up",
+      "also": ["chest"],
+      "zh": "心口",
+      "sign": [0.85, 0.02, 1.1]
+    },
+    "belly": {
+      "on": "chest",
+      "at": [0.2, -1.35, 0.9],
+      "palm": "me",
+      "tips": "in",
+      "also": ["stomach"],
+      "zh": "肚子",
+      "rare": true
+    },
+    "hips": {
+      "on": "hips",
+      "at": [0.8, -1.32, 0.2],
+      "palm": "in",
+      "tips": "you+down+in",
+      "also": ["hip", "waist"],
+      "zh": "腰",
+      "elbow": [0.88, 0.2, -0.42]
+    },
+    "back": {
+      "on": "chest",
+      "at": [0.25, -1.45, -0.75],
+      "palm": "me",
+      "tips": "in+down",
+      "also": ["behind", "behindback"],
+      "zh": "背后",
+      "rare": true
+    },
+    "front": {
+      "on": "chest",
+      "at": [0.85, 0.1, 1.0],
+      "palm": "you",
+      "tips": "up",
+      "zh": "身前",
+      "say": "肩前"
+    },
+    "center": {
+      "on": "chest",
+      "at": [0.06, -0.45, 1.2],
+      "palm": "in",
+      "tips": "up+you",
+      "zh": "正中",
+      "say": "胸前",
+      "also": ["middle"]
+    },
+    "raised": {
+      "on": "chest",
+      "at": [1.45, 0.2, 0.7],
+      "palm": "you",
+      "tips": "up",
+      "zh": "抬在肩旁",
+      "also": ["besideshoulder"],
+      "say": "抬在肩旁"
+    },
+    "low": {
+      "on": "chest",
+      "at": [1.15, -1.15, 0.95],
+      "palm": "up",
+      "tips": "you+out",
+      "zh": "身前低处",
+      "also": ["lap"],
+      "say": "腰前"
+    },
+    "out": {
+      "on": "arm",
+      "at": [0.99, 0, 0.12],
+      "palm": "you",
+      "tips": "out",
+      "zh": "向外伸开",
+      "also": ["wide", "apart", "spread"]
+    },
+    "floor": {
+      "on": "floor",
+      "at": [0.75, 0, 0.15],
+      "palm": "down",
+      "tips": "out",
+      "touch": "palm",
+      "also": [
+        "ground",
+        "carpet",
+        "rug",
+        "onFloor",
+        "地毯",
+        "地上",
+        "地板",
+        "地面"
+      ],
+      "zh": "撑在地上"
+    },
+    "forward": {
+      "on": "arm",
+      "at": [0.06, 0, 1],
+      "palm": "down",
+      "tips": "you",
+      "also": ["reach", "toward", "towards"],
+      "zh": "向前伸"
+    },
+    "up": {
+      "on": "arm",
+      "at": [0.1, 0.99, 0.1],
+      "palm": "you",
+      "tips": "up",
+      "also": ["high"],
+      "zh": "高举"
+    },
+    "down": {
+      "on": "arm",
+      "at": [0.235, -0.935, 0.085],
+      "palm": "in",
+      "tips": "down",
+      "also": ["rest", "hang", "sides", "side", "atside", "beside", "hanging"],
+      "zh": "垂下",
+      "loose": true
+    },
+    "hand": {
+      "on": "hand",
+      "at": [0, 0, 0],
+      "part": "palm",
+      "also": ["hands", "palms", "otherhand", "together", "touching"],
+      "zh": "另一只手",
+      "say": "两手相碰"
+    },
+    "wrist": {
+      "on": "hand",
+      "at": [0, 0, 0],
+      "part": "wrist",
+      "zh": "另一只手的手腕",
+      "rare": true
+    },
+    "hair": {
+      "on": "chest",
+      "at": [0.62, -0.35, 0.62],
+      "palm": "in+me",
+      "tips": "up+in",
+      "touch": "fingers",
+      "also": ["strand"],
+      "zh": "一缕头发",
+      "rare": true
+    },
+    "elbow": {
+      "on": "bone",
+      "bone": "LowerArm",
+      "at": [0, 0, -0.15],
+      "zh": "另一只胳膊肘",
+      "rare": true
+    },
+    "arm": {
+      "on": "bone",
+      "bone": "LowerArm",
+      "at": [0.5, 0.15, 0.1],
+      "also": ["forearm", "sleeve"],
+      "zh": "另一只小臂",
+      "rare": true
+    },
+    "thigh": {
+      "on": "bone",
+      "bone": "UpperLeg",
+      "at": [0.15, -0.9, 0.42],
+      "also": ["leg"],
+      "zh": "大腿",
+      "rare": true
+    },
+    "knee": {
+      "on": "bone",
+      "bone": "LowerLeg",
+      "at": [0.05, -0.05, 0.32],
+      "also": ["knees"],
+      "zh": "膝盖"
+    },
+    "foot": {
+      "on": "bone",
+      "bone": "Foot",
+      "at": [0.12, -0.15, 0.3],
+      "also": ["feet", "toes", "toe", "ankle"],
+      "zh": "脚"
+    }
+  },
+  "facing": {
+    "you": {
+      "to": [0, 0, 1],
+      "also": [
+        "forward",
+        "front",
+        "ahead",
+        "away",
+        "viewer",
+        "camera",
+        "user",
+        "player"
+      ],
+      "zh": "对方"
+    },
+    "me": {
+      "to": [0, 0, -1],
+      "also": ["back", "backward", "self", "herself", "body"],
+      "zh": "自己"
+    },
+    "up": {
+      "to": [0, 1, 0],
+      "also": ["upward", "upwards", "sky"],
+      "zh": "上"
+    },
+    "down": {
+      "to": [0, -1, 0],
+      "also": ["downward", "downwards", "floor", "ground"],
+      "zh": "下"
+    },
+    "in": {
+      "to": [-1, 0, 0],
+      "also": ["inward", "inwards", "inside"],
+      "zh": "朝中间"
+    },
+    "out": {
+      "to": [1, 0, 0],
+      "also": ["outward", "outwards", "outside", "side"],
+      "zh": "朝外"
+    },
+    "left": {
+      "to": [1, 0, 0],
+      "hers": true,
+      "zh": "你的左边",
+      "rare": true
+    },
+    "right": {
+      "to": [-1, 0, 0],
+      "hers": true,
+      "zh": "你的右边",
+      "rare": true
+    }
+  },
+  "move": {
+    "wave": {
+      "side": 15,
+      "wrist": [16, 0.13],
+      "rate": 1.9,
+      "times": 3,
+      "zh": "挥手"
+    },
+    "bend": {
+      "curl": 0.8,
+      "pulse": true,
+      "rate": 2.1,
+      "times": 2,
+      "also": ["fold"],
+      "zh": "弯手指"
+    },
+    "nod": {
+      "bend": 42,
+      "pulse": true,
+      "rate": 2,
+      "times": 2,
+      "also": ["flap", "beckon"],
+      "zh": "弯手腕"
+    },
+    "tap": {
+      "in": -0.3,
+      "pulse": true,
+      "rate": 2.2,
+      "times": 2,
+      "also": ["pat", "poke"],
+      "zh": "点、拍",
+      "rare": true
+    },
+    "clap": {
+      "in": -0.5,
+      "at": "hand",
+      "pulse": true,
+      "rate": 2.7,
+      "times": 4,
+      "zh": "鼓掌"
+    },
+    "wag": {
+      "wrist": 20,
+      "side": 5,
+      "rate": 2.3,
+      "times": 3,
+      "also": ["shake"],
+      "zh": "左右摇",
+      "rare": true
+    },
+    "twist": {
+      "twist": 32,
+      "rate": 2.2,
+      "times": 3,
+      "also": ["turn"],
+      "zh": "转手腕",
+      "rare": true
+    },
+    "circle": {
+      "x": 0.3,
+      "y": [0.3, 0.25],
+      "rate": 1,
+      "times": 2,
+      "zh": "画圈",
+      "rare": true
+    },
+    "push": {
+      "z": 0.65,
+      "pulse": true,
+      "rate": 1.5,
+      "times": 2,
+      "zh": "推",
+      "rare": true
+    },
+    "pump": {
+      "y": 0.5,
+      "pulse": true,
+      "rate": 1.8,
+      "times": 2,
+      "zh": "上下",
+      "rare": true
+    },
+    "swing": {
+      "x": 0.7,
+      "wrist": [14, 0.15],
+      "rate": 0.8,
+      "times": 2,
+      "also": ["sway"],
+      "zh": "大幅摆",
+      "rare": true
+    },
+    "wiggle": {
+      "curl": 0.55,
+      "ripple": 0.16,
+      "pulse": true,
+      "rate": 1.7,
+      "times": 3,
+      "also": ["tickle"],
+      "zh": "逐个动手指",
+      "rare": true
+    },
+    "tremble": {
+      "x": 0.035,
+      "y": [0.03, 0.3],
+      "rate": 7,
+      "times": 10,
+      "zh": "发抖",
+      "rare": true
+    }
+  },
+  "head": {
+    "tilt": {
+      "tilt": 13,
+      "turn": -3,
+      "up": -2,
+      "zh": "歪头"
+    },
+    "turn": {
+      "turn": 24,
+      "also": ["look"],
+      "zh": "转头"
+    },
+    "up": {
+      "up": 14,
+      "also": ["raise"],
+      "zh": "抬头"
+    },
+    "down": {
+      "up": -17,
+      "also": ["lower", "bow"],
+      "zh": "低头"
+    },
+    "forward": {
+      "poke": 0.14,
+      "up": 3,
+      "also": ["poke"],
+      "zh": "探头",
+      "rare": true
+    },
+    "back": {
+      "poke": -0.1,
+      "up": -5,
+      "zh": "缩头",
+      "rare": true
+    },
+    "nod": {
+      "move": {
+        "up": -13,
+        "pulse": true,
+        "rate": 1.9,
+        "times": 2
+      },
+      "also": ["yes", "bob"],
+      "zh": "点头"
+    },
+    "shake": {
+      "move": {
+        "turn": 15,
+        "rate": 1.7,
+        "times": 2
+      },
+      "also": ["no"],
+      "zh": "摇头"
+    },
+    "sway": {
+      "move": {
+        "tilt": 8,
+        "rate": 0.8,
+        "times": 2
+      },
+      "zh": "左右晃头",
+      "rare": true
+    }
+  },
+  "eyes": {
+    "you": {
+      "to": "you",
+      "also": ["user", "viewer", "me"],
+      "zh": "看你"
+    },
+    "hand": {
+      "to": "hand",
+      "also": ["hands"],
+      "zh": "看自己的手"
+    },
+    "away": {
+      "turn": 26,
+      "up": -9,
+      "also": ["aside"],
+      "zh": "看别处"
+    },
+    "up": {
+      "up": 20,
+      "zh": "向上"
+    },
+    "down": {
+      "up": -24,
+      "zh": "向下",
+      "rare": true
+    },
+    "left": {
+      "turn": 28,
+      "zh": "向左"
+    },
+    "right": {
+      "turn": -28,
+      "zh": "向右"
+    },
+    "closed": {
+      "lids": 1,
+      "also": ["close", "shut", "sleep", "asleep"],
+      "zh": "闭上"
+    },
+    "roll": {
+      "up": 42,
+      "also": ["rollup", "eyeroll"],
+      "zh": "翻白眼",
+      "say": "翻白眼",
+      "sign": true
+    }
+  },
+  "face": {
+    "smile": {
+      "shapes": {
+        "MouthSmile": 0.55,
+        "CheekSquint": 0.4,
+        "relaxed": 0.25
+      },
+      "preset": ["relaxed", 0.7],
+      "lids": 0.06,
+      "also": ["happy"],
+      "zh": "微笑"
+    },
+    "laugh": {
+      "shapes": {
+        "MouthSmile": 0.65,
+        "JawOpen": 0.5,
+        "CheekSquint": 0.7,
+        "relaxed": 0.5
+      },
+      "preset": ["happy", 0.9],
+      "lids": 0.45,
+      "also": ["grin"],
+      "zh": "大笑",
+      "rare": true
+    },
+    "joy": {
+      "shapes": {
+        "happy": 0.9
+      },
+      "preset": ["happy", 1],
+      "also": ["beam", "closedeyesmile", "excited", "delighted"],
+      "zh": "眯眼笑"
+    },
+    "shy": {
+      "shapes": {
+        "MouthSmile": 0.32,
+        "CheekSquint": 0.7,
+        "BrowInnerUp": 0.45,
+        "MouthPress": 0.25
+      },
+      "preset": ["relaxed", 0.5],
+      "lids": 0.28,
+      "also": ["bashful", "embarrassed"],
+      "zh": "害羞"
+    },
+    "sad": {
+      "shapes": {
+        "sad": 0.8,
+        "BrowInnerUp": 0.8,
+        "MouthFrown": 0.6
+      },
+      "preset": ["sad", 0.9],
+      "lids": 0.2,
+      "also": ["sorry", "cry", "crying"],
+      "zh": "难过"
+    },
+    "angry": {
+      "shapes": {
+        "angry": 0.75,
+        "BrowDown": 0.8,
+        "MouthFrown": 0.35,
+        "NoseSneer": 0.35
+      },
+      "preset": ["angry", 0.7],
+      "also": ["frown", "mad"],
+      "zh": "生气"
+    },
+    "pout": {
+      "shapes": {
+        "MouthPucker": 0.55,
+        "CheekPuff": 0.75,
+        "BrowDown": 0.55,
+        "MouthFrown": 0.3
+      },
+      "preset": ["angry", 0.4],
+      "also": ["sulk"],
+      "zh": "嘟嘴"
+    },
+    "surprised": {
+      "shapes": {
+        "Surprised": 0.55,
+        "BrowInnerUp": 0.7,
+        "BrowOuterUp": 0.6,
+        "EyeWide": 0.6,
+        "JawOpen": 0.3,
+        "MouthFunnel": 0.25
+      },
+      "preset": ["Surprised", 0.85],
+      "also": ["shocked", "wow", "surprise"],
+      "zh": "惊讶",
+      "rare": true
+    },
+    "worried": {
+      "shapes": {
+        "BrowInnerUp": 0.9,
+        "MouthFrown": 0.35,
+        "MouthPress": 0.35
+      },
+      "preset": ["sad", 0.45],
+      "also": ["afraid", "nervous", "scared"],
+      "zh": "担心",
+      "rare": true
+    },
+    "curious": {
+      "shapes": {
+        "BrowInnerUp": 0.35,
+        "BrowOuterUpRight": 0.7,
+        "EyeWide": 0.3,
+        "MouthPucker": 0.2
+      },
+      "preset": null,
+      "zh": "好奇",
+      "rare": true
+    },
+    "thinking": {
+      "shapes": {
+        "BrowInnerUp": 0.5,
+        "BrowOuterUpRight": 0.7,
+        "BrowDownLeft": 0.45,
+        "MouthPucker": 0.4,
+        "MouthLeft": 0.35
+      },
+      "preset": null,
+      "also": ["think", "puzzled", "confused"],
+      "zh": "思考",
+      "rare": true
+    },
+    "smug": {
+      "shapes": {
+        "MouthSmileRight": 0.75,
+        "MouthSmileLeft": 0.2,
+        "BrowOuterUpRight": 0.7,
+        "BrowDownLeft": 0.3
+      },
+      "preset": ["relaxed", 0.4],
+      "lids": 0.3,
+      "also": ["proud", "teasing", "smirk"],
+      "zh": "得意",
+      "rare": true
+    },
+    "serious": {
+      "shapes": {
+        "BrowDown": 0.55,
+        "EyeSquint": 0.4,
+        "MouthPress": 0.6
+      },
+      "preset": ["angry", 0.25],
+      "lids": 0.12,
+      "also": ["determined", "focused", "stern"],
+      "zh": "认真",
+      "rare": true
+    },
+    "sleepy": {
+      "shapes": {
+        "BrowInnerUp": 0.35,
+        "JawOpen": 0.08
+      },
+      "preset": null,
+      "lids": 0.62,
+      "also": ["tired", "bored"],
+      "zh": "困"
+    },
+    "wink": {
+      "shapes": {
+        "CheekSquint": 0.35
+      },
+      "preset": null,
+      "wink": true,
+      "zh": "眨一只眼"
+    },
+    "closed": {
+      "shapes": {},
+      "preset": null,
+      "lids": 1,
+      "also": ["eyesclosed", "closedeyes", "sleep", "asleep", "sleeping"],
+      "zh": "闭眼",
+      "rare": true
+    },
+    "neutral": {
+      "shapes": {},
+      "preset": null,
+      "also": ["calm", "none"],
+      "zh": "平静",
+      "rare": true
+    },
+    "sympathy": {
+      "shapes": {
+        "BrowInnerUp": 0.75,
+        "MouthSmile": 0.18,
+        "MouthPress": 0.2
+      },
+      "preset": ["sad", 0.3],
+      "lids": 0.12,
+      "also": ["caring", "sympathetic", "concerned", "tender"],
+      "zh": "心疼",
+      "rare": true
+    },
+    "tongue": {
+      "shapes": {
+        "TongueOut": 1,
+        "JawOpen": 0.35
+      },
+      "preset": null,
+      "also": ["tongueout", "stickouttongue", "bleh"],
+      "zh": "吐舌头",
+      "sign": true
+    }
+  },
+  "body": {
+    "lean": {
+      "lean": 9,
+      "also": ["leanin", "leanforward"],
+      "zh": "前倾"
+    },
+    "leanback": {
+      "lean": -7,
+      "zh": "后仰",
+      "rare": true
+    },
+    "side": {
+      "side": 8,
+      "also": ["leanside", "tilt"],
+      "zh": "侧身",
+      "rare": true
+    },
+    "turn": {
+      "go": {
+        "turn": 45
+      },
+      "also": ["rotate", "face"],
+      "zh": "转身，几度",
+      "say": "360 转一圈"
+    },
+    "turn away": {
+      "go": {
+        "face": 180
+      },
+      "also": [
+        "away",
+        "faceaway",
+        "facingaway",
+        "showback",
+        "turnyourback",
+        "turnyourbacktome",
+        "turnyourbacktoyou",
+        "turnherback",
+        "turnmyback",
+        "turnmybacktoyou",
+        "yourbacktome",
+        "backtoyou",
+        "backtoplayer",
+        "backtotheplayer"
+      ],
+      "zh": "背对对方",
+      "say": "背对对方"
+    },
+    "turn side": {
+      "go": {
+        "face": 90
+      },
+      "also": ["sideways", "turnsideways", "facesideways", "sideon", "profile"],
+      "zh": "侧身，left 是转向自己左边",
+      "say": "侧身"
+    },
+    "turn back": {
+      "go": {
+        "face": 0
+      },
+      "also": ["you", "player", "facing", "facefront"],
+      "zh": "转回正对",
+      "say": "转回正对"
+    },
+    "twist": {
+      "turn": 20,
+      "zh": "只扭上身",
+      "rare": true
+    },
+    "spin": {
+      "go": {
+        "turn": 360
+      },
+      "also": [
+        "twirl",
+        "pirouette",
+        "spinaround",
+        "fullturn",
+        "around",
+        "turnaround",
+        "turnround"
+      ],
+      "zh": "转一圈",
+      "rare": true
+    },
+    "step": {
+      "go": {
+        "side": 1
+      },
+      "also": ["walk", "move", "sidestep", "stepto"],
+      "zh": "往旁边走一步",
+      "say": "left x2 往左"
+    },
+    "closer": {
+      "go": {
+        "near": 1
+      },
+      "also": [
+        "nearer",
+        "approach",
+        "stepcloser",
+        "stepforward",
+        "stepforwards",
+        "comecloser",
+        "walkcloser",
+        "walkforward",
+        "stepin"
+      ],
+      "zh": "走近一步"
+    },
+    "step back": {
+      "go": {
+        "near": -1
+      },
+      "also": [
+        "farther",
+        "further",
+        "stepback",
+        "stepaway",
+        "moveback",
+        "walkback",
+        "backup"
+      ],
+      "zh": "退后一步"
+    },
+    "jump": {
+      "go": {
+        "jump": 1
+      },
+      "also": ["hop", "leap"],
+      "zh": "跳起来，脚离地"
+    },
+    "near": {
+      "go": {
+        "to": 1
+      },
+      "also": ["close", "closeup"],
+      "zh": "到跟前来",
+      "rare": true
+    },
+    "far": {
+      "go": {
+        "to": 0
+      },
+      "also": ["wholebody", "fullbody"],
+      "zh": "站到看得见全身的地方",
+      "rare": true
+    },
+    "hip": {
+      "hips": 0.2,
+      "side": -3,
+      "also": ["hips", "pose"],
+      "zh": "重心移到一条腿上",
+      "rare": true
+    },
+    "tall": {
+      "lean": -3,
+      "shoulders": -0.03,
+      "chest": 5,
+      "also": ["proud", "straight"],
+      "zh": "挺胸",
+      "rare": true
+    },
+    "slump": {
+      "lean": 5,
+      "shoulders": -0.05,
+      "chest": -9,
+      "also": ["droop"],
+      "zh": "垮下来",
+      "rare": true
+    },
+    "shrink": {
+      "shoulders": 0.14,
+      "chest": -6,
+      "lean": 2,
+      "also": ["hunch"],
+      "zh": "缩起来",
+      "rare": true
+    },
+    "bow": {
+      "lean": 30,
+      "headUp": -12,
+      "zh": "鞠躬"
+    },
+    "shrug": {
+      "move": {
+        "shoulders": 0.2,
+        "pulse": true,
+        "rate": 1.05,
+        "times": 1
+      },
+      "zh": "耸肩",
+      "rare": true
+    },
+    "sway": {
+      "move": {
+        "hips": 0.55,
+        "side": 7,
+        "rate": 0.5,
+        "times": 3
+      },
+      "also": ["dance"],
+      "zh": "左右摇摆"
+    },
+    "bounce": {
+      "move": {
+        "rise": -0.13,
+        "pulse": true,
+        "rate": 1.9,
+        "times": 3
+      },
+      "also": ["bob"],
+      "zh": "一颠一颠"
+    },
+    "sigh": {
+      "move": {
+        "shoulders": 0.13,
+        "chest": 9,
+        "pulse": true,
+        "rate": 0.5,
+        "times": 1
+      },
+      "zh": "叹气",
+      "rare": true
+    },
+    "kneel": {
+      "on": "knees",
+      "also": ["kneeldown", "kneeling", "onknees", "onyourknees", "bothknees"],
+      "zh": "双膝跪下",
+      "say": "跪下，left 只跪左膝"
+    },
+    "sit on heels": {
+      "on": "knees",
+      "rise": -2,
+      "also": ["sitonheels", "seiza", "kneellow", "kneelandsit"],
+      "zh": "跪坐",
+      "rare": true
+    },
+    "one knee": {
+      "on": "knee",
+      "also": [
+        "oneknee",
+        "ononeknee",
+        "kneelononeknee",
+        "propose",
+        "halfkneel"
+      ],
+      "zh": "单膝跪下",
+      "rare": true
+    },
+    "sit": {
+      "on": "seat",
+      "also": ["sitdown", "seated", "sitting", "sitonfloor", "sitontheground"],
+      "zh": "坐到地上",
+      "say": "坐地上"
+    },
+    "tiptoe": {
+      "on": "feet",
+      "rise": 0.15,
+      "also": [
+        "toes",
+        "ontoes",
+        "tiptoes",
+        "onpointe",
+        "pointe",
+        "releve",
+        "heelsup"
+      ],
+      "zh": "踮起脚尖"
+    },
+    "crouch": {
+      "on": "feet",
+      "rise": -2.8,
+      "also": ["squat", "duck", "crouchdown", "squatdown"],
+      "zh": "蹲下",
+      "lean": 8
+    },
+    "lie": {
+      "on": "back",
+      "also": [
+        "lieDown",
+        "lying",
+        "layDown",
+        "lay",
+        "lieBack",
+        "lieFlat",
+        "lieOnBack",
+        "onBack",
+        "onYourBack",
+        "onMyBack",
+        "supine",
+        "flat"
+      ],
+      "zh": "仰面躺下",
+      "say": "躺下，left 侧躺，front 趴下"
+    },
+    "lie on side": {
+      "on": "side",
+      "also": [
+        "lieSide",
+        "onSide",
+        "onOneSide",
+        "sideways lying",
+        "recline",
+        "reclining"
+      ],
+      "zh": "侧躺，一只手撑着",
+      "rare": true
+    },
+    "lie front": {
+      "on": "front",
+      "also": [
+        "lieOnFront",
+        "onFront",
+        "lieFaceDown",
+        "faceDown",
+        "prone",
+        "lieOnStomach",
+        "onStomach",
+        "onBelly",
+        "lieOnBelly",
+        "stomach",
+        "belly"
+      ],
+      "zh": "趴下",
+      "rare": true
+    },
+    "stand": {
+      "on": "feet",
+      "rise": 0,
+      "also": ["standup", "standing", "upright", "getup", "straighten"],
+      "zh": "站起来，站直",
+      "say": "站起来"
+    },
+    "apart": {
+      "on": "feet",
+      "apart": 1.2,
+      "also": ["feetapart", "wide", "wideStance"],
+      "zh": "两脚分开"
+    },
+    "lift": {
+      "on": "feet",
+      "lift": 0.6,
+      "also": [
+        "liftleg",
+        "liftfoot",
+        "legup",
+        "footup",
+        "raiseleg",
+        "raisefoot",
+        "leg",
+        "foot",
+        "kneeup",
+        "kick"
+      ],
+      "zh": "抬起一只脚"
+    }
+  },
+  "feet": {
+    "down": {
+      "also": ["beside", "in", "close", "closed", "together", "home", "center"],
+      "zh": "落在另一只脚旁边",
+      "rare": true
+    },
+    "out": {
+      "put": [1, 0, 0],
+      "also": ["side", "wide", "apart", "open", "outside"],
+      "zh": "往外侧"
+    },
+    "across": {
+      "put": [-1, 0, 0.35],
+      "also": ["cross", "crossed", "over"],
+      "zh": "交叉到另一只脚前面"
+    },
+    "behind": {
+      "put": [-1, 0, -0.35],
+      "also": ["crossback", "crossbehind"],
+      "zh": "交叉到另一只脚后面"
+    },
+    "forward": {
+      "put": [0, 0, 1],
+      "also": ["front", "ahead", "forwards"],
+      "zh": "往前"
+    },
+    "back": {
+      "put": [0, 0, -1],
+      "also": ["backward", "backwards"],
+      "zh": "往后"
+    },
+    "tap": {
+      "carries": false,
+      "also": ["touch", "point", "toe"],
+      "zh": "只点一下地，不踩上去"
+    },
+    "up": {
+      "put": [0, 0.35, 0.4],
+      "carries": false,
+      "also": ["lift", "lifted", "raise", "raised", "knee", "kneeup"],
+      "zh": "提起来"
+    },
+    "kick": {
+      "put": [0.1, 0.5, 1.7],
+      "carries": false,
+      "also": ["kicks"],
+      "zh": "踢出去"
+    },
+    "air": { "air": true, "also": ["jump", "hop", "leap"], "zh": "两脚离地" }
+  },
+  "feel": {
+    "slow": {
+      "speed": 0.62,
+      "zh": "慢"
+    },
+    "fast": {
+      "speed": 1.45,
+      "also": ["quick", "hurried"],
+      "zh": "快"
+    },
+    "small": {
+      "size": 0.62,
+      "also": ["subtle", "tiny"],
+      "zh": "小"
+    },
+    "big": {
+      "size": 1.35,
+      "also": ["large", "wide"],
+      "zh": "大"
+    },
+    "soft": {
+      "soft": 1.7,
+      "also": ["gentle", "tender"],
+      "zh": "软"
+    },
+    "firm": {
+      "soft": 0.35,
+      "also": ["sharp", "crisp", "hard"],
+      "zh": "硬、利落",
+      "rare": true
+    },
+    "calm": {
+      "life": 0.45,
+      "speed": 0.85,
+      "also": ["quiet"],
+      "zh": "平静",
+      "rare": true
+    },
+    "lively": {
+      "life": 1.7,
+      "speed": 1.12,
+      "also": ["playful", "bouncy", "cute"],
+      "zh": "活泼"
+    },
+    "excited": {
+      "life": 2,
+      "speed": 1.3,
+      "size": 1.2,
+      "also": ["energetic"],
+      "zh": "兴奋",
+      "rare": true
+    },
+    "tired": {
+      "life": 0.3,
+      "speed": 0.65,
+      "size": 0.75,
+      "soft": 1.5,
+      "also": ["lazy", "sad", "heavy"],
+      "zh": "没力气",
+      "rare": true
+    },
+    "shy": {
+      "size": 0.65,
+      "speed": 0.85,
+      "soft": 1.5,
+      "also": ["timid", "reluctant"],
+      "zh": "害羞",
+      "rare": true
+    }
+  },
+  "limits": {
+    "body": {
+      "lean": [-22, 60],
+      "side": [-24, 24],
+      "turn": [-38, 38],
+      "shoulders": [-0.09, 0.26],
+      "chest": [-16, 16],
+      "hips": [-0.6, 0.6],
+      "rise": [-3, 0.15],
+      "headUp": [-34, 34],
+      "apart": [-0.3, 7.6],
+      "lift": [-1, 1]
+    },
+    "head": {
+      "turn": [-58, 58],
+      "up": [-42, 34],
+      "tilt": [-28, 28],
+      "poke": [-0.2, 0.25]
+    },
+    "hand": {
+      "side": [-60, 60],
+      "wrist": [-60, 60],
+      "bend": [-70, 70],
+      "twist": [-110, 110],
+      "curl": [-1, 1],
+      "x": [-1.6, 1.6],
+      "y": [-1.6, 1.6],
+      "z": [-1.2, 1.2],
+      "in": [-1.2, 1.2]
+    },
+    "go": {
+      "turn": [-1080, 1080],
+      "side": [-8, 8],
+      "near": [-8, 8],
+      "jump": [0, 2.4],
+      "times": [1, 8]
+    }
+  }
+}

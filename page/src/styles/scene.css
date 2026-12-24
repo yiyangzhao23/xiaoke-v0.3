@@ -1,0 +1,78 @@
+/* The scene, her picture in it, and how dark its foot is. She fills the window;
+   everything else is light on the dark foot, or silk that appears only when
+   there is a question. */
+.scene,
+.stage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+/* What of her picture is free is its content box: between the controls, and
+   above the first line of her words, so that her feet are seen on the floor.
+   More words may lie over the foot of that, about so high. */
+.stage {
+  padding: 76px 0 172px;
+  --words: 32px;
+  touch-action: none;
+  user-select: none;
+}
+.stage[data-hand="thing"] {
+  cursor: grab;
+}
+.stage[data-hand="holds"],
+.stage[data-hand="turns"] {
+  cursor: grabbing;
+}
+.stage canvas,
+.stage img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: 50% 100%;
+}
+#app::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 136px;
+  background: linear-gradient(transparent, rgba(15, 18, 32, 0.8));
+  pointer-events: none;
+}
+/* Questions sit on the darkened scene itself, not in a box. */
+#app:is(
+    [data-over="yes"],
+    [data-screen="blocked"],
+    [data-screen="key"]
+  )::after {
+  height: 100%;
+  background: linear-gradient(
+    rgba(15, 18, 32, 0.05) 25%,
+    rgba(15, 18, 32, 0.94) 66%
+  );
+}
+#app[data-over="tall"]::after {
+  height: 100%;
+  background: linear-gradient(
+    rgba(15, 18, 32, 0.1) 8%,
+    rgba(15, 18, 32, 0.95) 46%
+  );
+}
+#app:is(
+    [data-screen="meet"],
+    [data-screen="login"],
+    [data-screen="greet"]
+  )::after {
+  height: 62%;
+  background: linear-gradient(transparent, rgba(15, 18, 32, 0.93) 56%);
+}
+/* She appears only once her model is loaded and can be drawn; going is
+   immediate, arriving is slow. */
+[data-present="yes"] .stage {
+  transition: opacity 0.9s;
+}
+[data-present="no"] .stage {
+  opacity: 0;
+}

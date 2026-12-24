@@ -1,0 +1,57 @@
+{
+  "name": "芭蕾",
+  "also": ["芭蕾舞", "芭蕾姿势", "ballet"],
+  "about": "五个芭蕾定格：侧点地，单腿立，侧身抬后腿，后腿弯起，屈膝谢礼",
+  "line": {
+    "bpm": 60,
+    "lasts": 15,
+    "face": "calm",
+    "feel": { "speed": 0.7 },
+    "then": [
+      {
+        "beats": 3,
+        "body": ["turn back", "tall"],
+        "feet": "right out tap",
+        "both": { "fingers": "soft", "at": ["out", 0, -0.06, 0.12] },
+        "head": "tilt left 0.3"
+      },
+      {
+        "beats": 3,
+        "body": "tall",
+        "feet": [{ "right": [-0.35, 0.55, 0.25] }],
+        "both": {
+          "fingers": "soft",
+          "at": ["up", 0.12, -0.05, 0.05],
+          "elbow": "out"
+        },
+        "head": "tilt left 0.3"
+      },
+      {
+        "beats": 3,
+        "body": ["turn side", { "lean": 28 }],
+        "feet": [{ "right": [0, 0.8, -2.2] }],
+        "right": { "fingers": "soft", "at": ["forward", 0, 0.15, 0] },
+        "left": { "fingers": "soft", "at": "out" },
+        "head": "up 0.3"
+      },
+      {
+        "beats": 3,
+        "body": ["turn side", { "lean": 6 }],
+        "feet": [{ "right": [0.2, 0.6, -1] }],
+        "left": { "fingers": "soft", "at": "up" },
+        "right": { "fingers": "soft", "at": "out+down" },
+        "head": "up 0.3",
+        "face": "smile"
+      },
+      {
+        "beats": 3,
+        "body": ["turn back", "crouch 0.18"],
+        "feet": "right behind",
+        "both": { "fingers": "soft", "at": "out+down" },
+        "head": "down 0.4",
+        "eyes": "down",
+        "face": "smile"
+      }
+    ]
+  }
+}

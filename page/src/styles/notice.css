@@ -1,0 +1,22 @@
+/* Something went wrong: one line, and what to do about it. */
+.notice {
+  position: absolute;
+  z-index: 4;
+  inset: auto 24px 112px;
+  width: fit-content;
+  max-width: calc(100% - 48px);
+  margin-inline: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 12px;
+  padding: 10px 12px 10px 24px;
+  border-radius: 28px;
+  background: var(--night);
+  box-shadow: inset 0 0 0 1.5px var(--eye);
+}
+.notice .quiet {
+  background: none;
+  color: var(--silk-dim);
+}

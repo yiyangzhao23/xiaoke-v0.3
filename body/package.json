@@ -1,0 +1,28 @@
+{
+  "name": "@xiaoke/body",
+  "version": "0.3.0",
+  "private": true,
+  "description": "小可's body language: the lines she writes, her movements, and a three-vrm adapter",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./three-vrm": "./src/three-vrm/index.ts"
+  },
+  "files": [
+    "src",
+    "data",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@pixiv/three-vrm": "3.6.0",
+    "three": "0.180.0"
+  },
+  "peerDependenciesMeta": {
+    "@pixiv/three-vrm": {
+      "optional": true
+    },
+    "three": {
+      "optional": true
+    }
+  }
+}

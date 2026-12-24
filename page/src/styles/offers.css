@@ -1,0 +1,70 @@
+/* Small things around her words: what she waits for, what she offers to do
+   next, and the list of all that was said. */
+.waits {
+  max-width: 22em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.words .row {
+  justify-content: center;
+}
+/* An offer comes and goes in the middle; the way back stays at the right. */
+.after {
+  position: relative;
+  width: min(820px, 100%);
+  min-height: 44px;
+}
+.after [data-press="offer"] {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.after .past {
+  position: absolute;
+  right: 0;
+  top: 0;
+  background: var(--shade);
+  color: var(--silk);
+}
+/* With room at the side, the way back stands beside what she said, so that
+   her words do not move up onto what she is holding when she has finished. */
+@media (min-width: 860px) {
+  .after {
+    width: min(1000px, 100%);
+  }
+  .after .past {
+    top: auto;
+    bottom: 0;
+  }
+  .after:not(:has([data-press="offer"])) {
+    position: absolute;
+    inset: auto 0 0;
+    margin-inline: auto;
+    min-height: 0;
+  }
+}
+.lines {
+  list-style: none;
+  padding: 0 4px;
+  margin: 0;
+  width: min(34em, 100%);
+  max-height: 40dvh;
+  overflow-y: auto;
+  text-align: left;
+  display: grid;
+  gap: 10px;
+}
+.lines li {
+  display: grid;
+  grid-template-columns: 3.2em 1fr;
+}
+.lines .who {
+  color: var(--silk-dim);
+}
+.lines .her {
+  font-family: var(--voice);
+  font-size: 18px;
+}
+.lines .who {
+  font: 14px/2 var(--ui);
+}

@@ -1,0 +1,12 @@
+node_modules/
+/bin/
+/page/dist/*
+!/page/dist/.keep
+/xiaoke
+/xiaoke.exe
+/xiaoke-*
+*.log
+.env*
+__pycache__/
+*.vrm
+.DS_Store

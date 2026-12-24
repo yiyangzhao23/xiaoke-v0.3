@@ -1,0 +1,46 @@
+/* What can be pressed: main, quiet, soft (in words.css), a link, and stopping
+   her. A row of them stands side by side. */
+button,
+.button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  border-radius: 999px;
+  min-height: 44px;
+  padding: 0.4em 1.25em;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.main {
+  background: var(--wing);
+  color: var(--ink);
+  font-weight: 600;
+}
+.main:hover {
+  background: #e2ea78;
+}
+.quiet {
+  background: var(--shade);
+  color: var(--silk);
+}
+.quiet:hover {
+  background: #2a2f4a;
+}
+.link {
+  padding: 0.4em 0.2em;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+.stop {
+  background: var(--eye);
+}
+.stop:hover {
+  background: #ffb3a2;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}

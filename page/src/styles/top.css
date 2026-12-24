@@ -1,0 +1,131 @@
+/* The top of the window: one sentence about what she is doing, the line that
+   says a talk is being recorded, and the buttons at the right. */
+.top {
+  position: absolute;
+  z-index: 3;
+  inset: 20px 24px auto;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.status {
+  min-height: 44px;
+  padding: 0.45em 1.1em 0.45em 2.3em;
+  border-radius: 999px;
+  background: var(--shade);
+  position: relative;
+}
+/* Said for as long as it is so: one line above everything. */
+.record {
+  position: absolute;
+  z-index: 3;
+  inset: 0 0 auto;
+  padding: 2px 12px;
+  background: var(--shade);
+  font-size: 12px;
+  line-height: 18px;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.record:not([hidden]) + .top {
+  margin-top: 14px;
+}
+.path {
+  overflow-wrap: anywhere;
+}
+.line1 {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.line1 .status {
+  width: fit-content;
+}
+.mode {
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--shade);
+  color: var(--silk);
+  font-size: 12px;
+  line-height: 18px;
+  white-space: nowrap;
+}
+.mode[hidden] {
+  display: none;
+}
+.status:empty {
+  visibility: hidden;
+}
+/* A small copy of the opening, so the state never depends on the scene. */
+.status::before {
+  content: "";
+  position: absolute;
+  left: 1.05em;
+  top: 50%;
+  height: 18px;
+  width: 8px;
+  translate: -20% -50%;
+  border-radius: 50%;
+  background: var(--silk-dim);
+  transition: width 0.3s;
+}
+[data-light="listen"] .status::before {
+  width: 13px;
+  background: var(--wing);
+}
+[data-light="think"] .status::before {
+  width: 4px;
+}
+[data-light="away"] .status::before {
+  width: 2px;
+}
+.now {
+  display: flex;
+  gap: 8px;
+}
+/* Buttons keep to the right, so the sentence can change length beside them. */
+.now {
+  margin-left: auto;
+}
+.now button:first-child:not(:last-child) {
+  min-width: 6em;
+}
+.now[hidden] + .tools {
+  margin-left: auto;
+}
+.tools {
+  display: flex;
+  gap: 8px;
+}
+/* Watching: the mark becomes an open eye and the sentence turns to silk. */
+[data-playing="watching"] .status {
+  background: var(--silk);
+  color: var(--ink);
+  font-weight: 600;
+  padding-left: 3.4em;
+}
+[data-playing="watching"] .status::before {
+  left: 1.05em;
+  width: 24px;
+  height: 14px;
+  translate: 0 -50%;
+  background: radial-gradient(circle, var(--ink) 4px, transparent 4.6px);
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+}
+/* Not watching, though a window is shared: the eye is closed. */
+:is([data-playing="paused"], [data-playing="held"]) .status {
+  padding-left: 3.4em;
+}
+:is([data-playing="paused"], [data-playing="held"]) .status::before {
+  left: 1.05em;
+  width: 24px;
+  height: 10px;
+  translate: 0 -30%;
+  background: none;
+  border: solid var(--silk-dim);
+  border-width: 0 0 2px;
+  border-radius: 0 0 50% 50%;
+}

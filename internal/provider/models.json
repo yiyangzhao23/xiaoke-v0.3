@@ -1,0 +1,203 @@
+{
+  "models": [
+    {
+      "name": "deepseek-flash",
+      "service": "openrouter",
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "can": ["tools", "pictures"],
+      "options": {
+        "reasoning": { "enabled": false },
+        "provider": {
+          "zdr": true,
+          "sort": "latency",
+          "max_price": { "prompt": 0.3, "completion": 1.2 }
+        }
+      },
+      "most": 0.005,
+      "detail": { "fine": "original", "coarse": "low" },
+      "note": [
+        "Takes up requests as well as gemini-flash-lite, begins sooner and costs a quarter.",
+        "Beside a game it takes requests for a gesture of hers for something in the game.",
+        "Dozens of companies host it: only those that keep nothing, the quickest first, none above the price that most is made of (8,000 tokens to read, 2,000 to write)."
+      ]
+    },
+    {
+      "name": "gemini-flash-lite",
+      "service": "openrouter",
+      "id": "google/gemini-3.5-flash-lite",
+      "can": ["tools", "pictures"],
+      "options": { "reasoning": { "effort": "minimal" } },
+      "most": 0.008,
+      "detail": { "fine": "original", "coarse": "low" },
+      "note": [
+        "Looks at the window less often than deepseek-flash when nobody asked.",
+        "A picture counts about 1,100 tokens whatever its size, 300 with low, 2,200 with original."
+      ]
+    },
+    {
+      "name": "gemini-flash",
+      "service": "openrouter",
+      "id": "google/gemini-3.8-flash",
+      "can": ["tools", "pictures"],
+      "options": { "reasoning": { "effort": "low" } },
+      "most": 0.025,
+      "waitSeconds": 20,
+      "detail": { "fine": "original", "coarse": "low" },
+      "note": [
+        "Sees clearly better than gemini-flash-lite, and is the one to answer about a picture.",
+        "It cannot be told not to think; low is its least.",
+        "Of most, 2,000 tokens to write are 0.0075, the rest is 20,000 to read.",
+        "The wait is longer than she waits herself, so that no second request starts just before she gives up."
+      ]
+    },
+    {
+      "name": "jev",
+      "service": "openrouter",
+      "id": "typesafe/jev-1.16",
+      "can": ["questions", "pictures"],
+      "most": 0.0005,
+      "smallestPicture": 300,
+      "limits": {
+        "needs": 0.35,
+        "named": 0.4,
+        "displeased": 0.4,
+        "care": 0.25,
+        "promised": 0.5,
+        "changes": 0.5,
+        "halts": 0.3,
+        "harm": 0.3,
+        "mail": 0.5,
+        "moment": 0.25,
+        "stuck": 0.25,
+        "busy": 0.85,
+        "apart": 0.85,
+        "hint": 0.4,
+        "happened": 0.5
+      },
+      "note": [
+        "limits: how sure it has to be for a yes, for each question. They belong to this model: for another one every one of them has to be measured again.",
+        "needs: a needless look costs a cent at most, so it is low.",
+        "care: low, because care for nothing costs only two seconds.",
+        "named, displeased: a yes to one that she has not learnt costs a movement written by the strong model.",
+        "changes: being asked twice is odd, so it is not low. halts: stopping for nothing costs another click, going on against the player's will costs more.",
+        "harm and mail: lower than looks necessary, and meant so. A false stop costs less than a purchase. They hold only with the picture of the whole window beside the marked place.",
+        "A model without harm and mail cannot check a click, so she makes none. Do not guess them: measure on real buttons, harmful and harmless ones, that the model has not seen.",
+        "moment, stuck, busy, apart are for her own remarks, which still come too rarely or too late and are sometimes wrong.",
+        "smallestPicture: it refuses a side of 262 pixels and takes one of 280."
+      ]
+    },
+    {
+      "name": "opus",
+      "service": "openrouter",
+      "id": "anthropic/claude-opus-5.5",
+      "can": ["writing"],
+      "options": {
+        "max_tokens": 8000,
+        "reasoning": { "effort": "medium" },
+        "provider": { "zdr": true }
+      },
+      "most": 0.24,
+      "waitSeconds": 90,
+      "note": [
+        "Dollars per million tokens: 4 to read, 20 to write.",
+        "most: 8,000 tokens to write and 20,000 to read.",
+        "Another model in this place must be offered by a host that keeps nothing: https://openrouter.ai/api/v1/endpoints/zdr lists them."
+      ]
+    },
+    {
+      "name": "sonnet",
+      "service": "openrouter",
+      "id": "anthropic/claude-sonnet-5.6",
+      "can": ["writing"],
+      "options": {
+        "max_tokens": 8000,
+        "reasoning": { "effort": "medium" },
+        "provider": { "zdr": true }
+      },
+      "most": 0.1,
+      "waitSeconds": 90,
+      "note": ["2 dollars to read, 10 to write."]
+    },
+    {
+      "name": "deepseek-pro",
+      "service": "openrouter",
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "can": ["writing"],
+      "options": {
+        "max_tokens": 8000,
+        "reasoning": { "effort": "medium" },
+        "provider": {
+          "zdr": true,
+          "max_price": { "prompt": 2, "completion": 6 }
+        }
+      },
+      "most": 0.07,
+      "waitSeconds": 90,
+      "note": [
+        "0.66 dollars to read, 1.98 to write; no host above the price that most is made of."
+      ]
+    },
+    {
+      "name": "own-ears",
+      "service": "here",
+      "id": "x-asr-zh-en-2026-06-03",
+      "can": ["hearing"],
+      "note": [
+        "The recognizer on this computer: a name in internal/recognizer/recognizers.json.",
+        "The sound goes nowhere."
+      ]
+    },
+    {
+      "name": "mai-transcribe",
+      "service": "openrouter",
+      "id": "microsoft/mai-transcribe-2.5",
+      "can": ["hearing"],
+      "most": 0.002,
+      "note": [
+        "Not in use.",
+        "With it in the place hear, the player's voice leaves the computer."
+      ]
+    },
+    {
+      "name": "calm",
+      "label": "平稳",
+      "service": "openrouter",
+      "id": "microsoft/mai-voice-2.1-flash",
+      "speaker": "zh-CN-Mei:MAI-Voice-2.1-Flash",
+      "can": ["speaking"],
+      "most": 0.002,
+      "perCharacter": 0.000015,
+      "note": ["Prices of the voices: from the service's list."]
+    },
+    {
+      "name": "clear",
+      "label": "清亮",
+      "service": "openrouter",
+      "id": "qwen/qwen3-tts-1.7b",
+      "speaker": "serena",
+      "can": ["speaking"],
+      "most": 0.002,
+      "perCharacter": 0.00002
+    },
+    {
+      "name": "lively",
+      "label": "活泼",
+      "service": "openrouter",
+      "id": "stepfun/stepaudio-3-tts",
+      "speaker": "lively-girl",
+      "can": ["speaking"],
+      "most": 0.002,
+      "perCharacter": 0.000014
+    }
+  ],
+  "offers": { "compose": "opus" },
+  "places": {
+    "compose": "",
+    "talk": "deepseek-flash",
+    "play": "gemini-flash-lite",
+    "see": "gemini-flash",
+    "attention": "jev",
+    "hear": "own-ears",
+    "voice": "calm"
+  }
+}

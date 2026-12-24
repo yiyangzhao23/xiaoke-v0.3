@@ -1,0 +1,47 @@
+{
+  "name": "模特",
+  "also": ["模特姿势", "走秀", "拍照姿势", "model"],
+  "about": "四个杂志大片的定格：交叉步叉腰，撩头发，侧身回眸，双手叉腰",
+  "line": {
+    "bpm": 60,
+    "lasts": 12,
+    "face": "serious",
+    "feel": { "speed": 0.9 },
+    "then": [
+      {
+        "beats": 3,
+        "body": ["turn back", "hip right"],
+        "feet": "left across",
+        "right": { "fingers": "flat", "at": "hips" },
+        "left": { "fingers": "soft", "at": "down" },
+        "head": "tilt left 0.4",
+        "face": "smug"
+      },
+      {
+        "beats": 3,
+        "body": { "lean": -5, "hips": -6 },
+        "feet": "left forward tap",
+        "right": { "fingers": "soft", "at": "hair", "elbow": "up" },
+        "left": { "fingers": "flat", "at": "hips" },
+        "head": "tilt right 0.5"
+      },
+      {
+        "beats": 3,
+        "body": "turn side",
+        "feet": "left forward",
+        "right": { "fingers": "flat", "at": "hips" },
+        "left": { "fingers": "soft", "at": "down" },
+        "head": ["up 0.3", "tilt left 0.3"],
+        "eyes": "you"
+      },
+      {
+        "beats": 3,
+        "body": ["turn back", "hip left"],
+        "feet": "right across",
+        "both": { "fingers": "flat", "at": "hips" },
+        "head": "tilt right 0.3",
+        "face": "smug"
+      }
+    ]
+  }
+}

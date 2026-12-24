@@ -1,0 +1,27 @@
+/* While she acts, stopping her is the only control that matters. */
+.hands {
+  position: absolute;
+  z-index: 3;
+  inset: auto 24px 28px;
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  text-align: center;
+}
+.hands .stop {
+  width: min(100%, 440px);
+  min-height: 72px;
+  color: var(--ink);
+  font-size: 22px;
+  font-weight: 600;
+}
+/* Nothing she could do with words until this is settled. */
+[data-stuck="yes"] .bar {
+  display: none;
+}
+[data-acting="yes"] :is(.bar, .tools) {
+  display: none;
+}
+[data-acting="yes"] .words {
+  bottom: 160px;
+}

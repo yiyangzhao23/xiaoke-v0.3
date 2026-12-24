@@ -1,0 +1,17 @@
+/* All styles of the page. The order counts: of two rules that say the same as
+   strongly, the later one holds. */
+@import "./tokens.css";
+@import "./base.css";
+@import "./scene.css";
+@import "./buttons.css";
+@import "./top.css";
+@import "./words.css";
+@import "./notice.css";
+@import "./bar.css";
+@import "./hands.css";
+@import "./offers.css";
+@import "./questions.css";
+@import "./settings.css";
+@import "./controls.css";
+@import "./narrow.css";
+@import "./still.css";

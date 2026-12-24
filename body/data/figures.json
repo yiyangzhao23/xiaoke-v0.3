@@ -1,0 +1,74 @@
+{
+  "74fdd0b5eca1c194f1d8063bb77a3d37a5f9e9042b7b51eaebec596bfb509731": [
+    {
+      "of": ["Jellyfish_hat002", "Jellyfish_hat2003", "Jellyfish_hat2001"],
+      "thing": "软帽",
+      "colours": ["白", "黑"]
+    },
+    {
+      "of": ["Ʈβ004"],
+      "thing": "白飘带",
+      "unit": "条",
+      "count": 2,
+      "colours": ["白"]
+    },
+    {
+      "of": ["Ʈβ001", "Ʈβ002"],
+      "thing": "黑纱",
+      "unit": "片",
+      "count": 2,
+      "colours": ["黑"]
+    },
+    {
+      "of": ["Plane010", "Plane001"],
+      "thing": "白花",
+      "unit": "朵",
+      "count": 2,
+      "colours": ["白"]
+    },
+    {
+      "of": ["Plane007", "Plane008", "Plane009"],
+      "thing": "黑玫瑰",
+      "unit": "朵",
+      "count": 3,
+      "colours": ["黑"]
+    },
+    { "of": ["Cylinder004_1"], "thing": "花边领圈" },
+    { "of": ["Cylinder004_2"], "thing": "黑丝带", "colours": ["黑"] },
+    {
+      "of": ["Cube009", "Cube009_1", "Cube009_2"],
+      "thing": "胸针",
+      "colours": ["金", "绿"]
+    },
+    {
+      "of": ["连衣裙1_1", "连衣裙1_2"],
+      "thing": "露肩上衣",
+      "colours": ["灰", "白"]
+    },
+    { "of": ["Cylinder001"], "thing": "短裙", "colours": ["黑"] },
+    { "of": ["Cylinder010"], "thing": "衬裙", "colours": ["白", "黄绿"] },
+    { "of": ["连衣裙1001"], "thing": "长后摆", "colours": ["白"] },
+    {
+      "of": ["nurbsToPoly1", "Cylinder010_1", "Body_(merged)baked002_2"],
+      "thing": ""
+    },
+    {
+      "of": ["Cylinder010_2"],
+      "thing": "蝴蝶结",
+      "unit": "个",
+      "count": 2,
+      "colours": ["黑", "蓝"]
+    },
+    {
+      "of": ["蝴蝶"],
+      "thing": "蝴蝶",
+      "unit": "只",
+      "count": 12,
+      "colours": ["黑", "黄绿"]
+    },
+    { "thing": "长手套", "on": ["leftHand", "rightHand"], "colours": ["白"] },
+    { "thing": "长袜", "on": ["rightLowerLeg"], "colours": ["黄绿"] },
+    { "thing": "中筒袜", "on": ["leftLowerLeg"], "colours": ["白"] },
+    { "of": ["Body001"], "thing": "高跟鞋", "colours": ["黑"] }
+  ]
+}

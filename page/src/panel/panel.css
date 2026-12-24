@@ -1,0 +1,114 @@
+/* The small picture of the player, and the button that turns the camera off,
+   stay in sight: beside the panel, or above it where there is no room. */
+#app:has(~ .panel) .me {
+  right: calc(430px + 32px);
+}
+@media (max-width: 680px) {
+  #app:has(~ .panel) .me {
+    top: 76px;
+    right: 16px;
+  }
+  .panel.panel {
+    top: 210px;
+    max-height: calc(100vh - 450px);
+  }
+}
+.panel {
+  position: fixed;
+  z-index: 60;
+  top: 76px;
+  right: 16px;
+  width: min(430px, calc(100vw - 32px));
+  max-height: calc(100vh - 250px);
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  background: #171a2bf2;
+  color: #e8eaf2;
+  font:
+    12px/1.5 ui-monospace,
+    Menlo,
+    "PingFang SC",
+    monospace;
+}
+.panel > div {
+  overflow: auto;
+  padding: 4px 12px 12px;
+}
+.panel nav {
+  display: flex;
+  gap: 4px;
+  padding: 8px;
+}
+.panel button {
+  border: 0;
+  border-radius: 6px;
+  min-height: 0;
+  padding: 4px 10px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.panel button:hover,
+.panel nav [aria-pressed="true"] {
+  background: #ffffff1f;
+}
+.panel [data-close] {
+  margin-left: auto;
+}
+.panel table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.panel :is(td, th) {
+  padding: 3px 4px;
+  text-align: right;
+  font-weight: normal;
+  border-top: 1px solid #ffffff1f;
+}
+.panel :is(td, th):first-child {
+  text-align: left;
+}
+.panel tr:last-child td {
+  font-weight: bold;
+}
+.panel dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 2px 12px;
+  margin: 6px 0 10px;
+}
+.panel dt,
+.panel p {
+  opacity: 0.7;
+}
+.panel dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.panel .requests button {
+  display: grid;
+  grid-template-columns: 5.5em 6em 1fr 3.5em 6.5em 0.5em;
+  gap: 6px;
+  width: 100%;
+  padding: 3px 4px;
+  text-align: left;
+}
+.panel .requests dl {
+  padding: 0 4px 6px 16px;
+}
+.panel h3 {
+  margin: 10px 0 4px;
+  font: inherit;
+  font-weight: bold;
+}
+.panel ol {
+  margin: 0;
+  padding-left: 2.2em;
+}
+.panel pre {
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

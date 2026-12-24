@@ -1,0 +1,297 @@
+{
+  "about": "Movements she has practised, and moods. Both are written in the body language of score.json, so each can be used, changed or built upon like anything else.",
+  "moves": {
+    "wave": {
+      "zh": "挥手",
+      "also": ["hello", "hi", "bye", "greet"],
+      "right": {
+        "fingers": "open",
+        "at": "raised",
+        "move": "wave"
+      },
+      "head": "tilt right 0.7",
+      "face": "smile",
+      "feel": "lively"
+    },
+    "bunny": {
+      "zh": "兔耳朵",
+      "also": ["rabbit", "bunnyears"],
+      "both": {
+        "fingers": "V",
+        "at": "headTop",
+        "move": "bend x3"
+      },
+      "head": "tilt 0.5",
+      "face": "joy",
+      "body": "bounce x3 0.5",
+      "feel": "lively"
+    },
+    "photo": {
+      "zh": "比耶拍照",
+      "also": ["selfie", "比耶"],
+      "right": {
+        "fingers": "V",
+        "at": "cheek"
+      },
+      "head": "tilt right",
+      "face": "smile, wink",
+      "body": "hip left 0.6",
+      "feel": "lively",
+      "rare": true
+    },
+    "two": {
+      "zh": "数字二",
+      "rare": true,
+      "also": ["number2"],
+      "right": {
+        "fingers": "V",
+        "at": "front"
+      },
+      "face": "neutral",
+      "feel": "calm"
+    },
+    "akimbo": {
+      "zh": "叉腰生气",
+      "also": ["hips", "handsonhips"],
+      "both": {
+        "fingers": "fist",
+        "at": "hips"
+      },
+      "head": "down 0.3, turn left 0.4",
+      "face": "pout",
+      "body": "lean 0.7",
+      "feel": "firm",
+      "rare": true
+    },
+    "giggle": {
+      "zh": "捂嘴笑",
+      "also": ["covermouth"],
+      "right": {
+        "fingers": "flat",
+        "at": "mouth"
+      },
+      "head": "tilt right 0.6, down 0.4",
+      "face": "joy",
+      "body": {
+        "do": "shrink 0.5",
+        "move": {
+          "shoulders": 0.05,
+          "pulse": true,
+          "rate": 3.4,
+          "times": 5
+        }
+      },
+      "rare": true
+    },
+    "think": {
+      "zh": "托下巴想",
+      "also": ["chinrest", "ponder"],
+      "right": {
+        "fingers": "point",
+        "at": "chin",
+        "move": "tap x2"
+      },
+      "left": {
+        "fingers": "soft",
+        "at": "belly"
+      },
+      "head": "tilt left 0.7, up 0.3",
+      "eyes": "up",
+      "face": "thinking",
+      "feel": "calm",
+      "rare": true
+    },
+    "heart": {
+      "zh": "双手比心",
+      "also": ["handheart", "比心"],
+      "both": {
+        "fingers": "heart",
+        "at": ["hand+shoulder", 0, 0.1, 0.35],
+        "elbow": "out+down"
+      },
+      "head": "tilt left 0.7",
+      "face": "joy",
+      "body": "bounce x1 0.4",
+      "feel": "lively",
+      "rare": true
+    },
+    "cheer": {
+      "zh": "欢呼",
+      "also": ["hooray", "yay"],
+      "both": {
+        "fingers": "fist",
+        "at": "up",
+        "move": "pump x3"
+      },
+      "head": "up 0.5",
+      "face": "laugh",
+      "body": "bounce x3",
+      "feel": "excited",
+      "rare": true
+    },
+    "no": {
+      "zh": "摆手指不行",
+      "also": ["wagfinger", "nope"],
+      "right": {
+        "fingers": "point",
+        "at": "front",
+        "tips": "up",
+        "palm": "you",
+        "move": "wag"
+      },
+      "head": "shake",
+      "face": "smug",
+      "rare": true
+    },
+    "bow": {
+      "zh": "鞠躬",
+      "both": {
+        "fingers": "flat",
+        "at": "belly"
+      },
+      "body": "bow 0.75",
+      "head": "down 0.5",
+      "eyes": "down",
+      "face": "smile",
+      "feel": "calm",
+      "rare": true
+    },
+    "paw": {
+      "zh": "招财猫",
+      "also": ["luckycat", "cat"],
+      "right": {
+        "fingers": "paw",
+        "at": "ear",
+        "palm": "you",
+        "move": "nod x3"
+      },
+      "left": {
+        "fingers": "paw",
+        "at": "heart",
+        "palm": "down+you",
+        "tips": "you"
+      },
+      "head": "tilt right 0.8",
+      "face": "joy",
+      "feel": "lively",
+      "rare": true
+    },
+    "clap": {
+      "zh": "鼓掌",
+      "rare": true,
+      "both": {
+        "fingers": "flat",
+        "at": "hand",
+        "move": "clap"
+      },
+      "head": "nod 0.5",
+      "face": "joy",
+      "feel": "lively"
+    },
+    "dance": {
+      "zh": "跳舞",
+      "also": ["dancing", "groove"],
+      "bpm": 118,
+      "lasts": 8,
+      "face": "joy",
+      "feel": "lively",
+      "feet": ["right out 0.7", "left", "left out 0.7", "right"],
+      "body": ["hip right", "hip right", "hip left", "hip left"],
+      "head": [
+        "tilt right 0.6",
+        "tilt right 0.3",
+        "tilt left 0.6",
+        "tilt left 0.3"
+      ],
+      "right": [
+        {
+          "fingers": "open",
+          "at": "up"
+        },
+        "~",
+        {
+          "fingers": "fist",
+          "at": "chest"
+        },
+        "~",
+        {
+          "fingers": "open",
+          "at": "out"
+        },
+        "~",
+        {
+          "fingers": "fist",
+          "at": "chest"
+        },
+        "~"
+      ],
+      "left": [
+        {
+          "fingers": "open",
+          "at": "out"
+        },
+        "~",
+        {
+          "fingers": "fist",
+          "at": "chest"
+        },
+        "~",
+        {
+          "fingers": "open",
+          "at": "up"
+        },
+        "~",
+        {
+          "fingers": "fist",
+          "at": "chest"
+        },
+        "~"
+      ]
+    }
+  },
+  "moods": {
+    "happy": {
+      "zh": "开心",
+      "face": "smile 0.75",
+      "body": "tall 0.4",
+      "feel": "lively"
+    },
+    "shy": {
+      "zh": "害羞",
+      "face": "shy 0.85",
+      "head": "down 0.6, turn right 0.35, tilt left 0.3",
+      "eyes": "you",
+      "body": "shrink 0.6",
+      "both": {
+        "at": [0.06, -1.5, 0.95],
+        "fingers": "soft",
+        "palm": "me",
+        "tips": "in"
+      },
+      "feel": "shy"
+    },
+    "sad": {
+      "zh": "难过",
+      "face": "sad 0.85",
+      "head": "down",
+      "eyes": "down 0.6",
+      "body": "slump",
+      "feel": "tired"
+    },
+    "angry": {
+      "zh": "生气",
+      "face": "angry 0.8",
+      "head": "down 0.4",
+      "body": "tall, lean 0.3",
+      "both": {
+        "at": "down",
+        "fingers": "fist"
+      },
+      "feel": "firm"
+    },
+    "calm": {
+      "zh": "平静",
+      "feel": "calm"
+    }
+  }
+}

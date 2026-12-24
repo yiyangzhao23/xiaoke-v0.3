@@ -1,0 +1,120 @@
+/* What the settings are chosen with: choices, files, sliders, the bar of the
+   microphone, sums of money, and the part that folds out. */
+.choice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.choice label {
+  position: relative;
+  cursor: pointer;
+}
+.choice input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+.choice span {
+  display: block;
+  line-height: 42px;
+  padding: 0 1.25em;
+  border-radius: 999px;
+  border: 1px solid #7a82a6;
+}
+.choice input:checked + span {
+  background: var(--silk);
+  border-color: var(--silk);
+  color: var(--ink);
+  font-weight: 600;
+}
+.choice input:focus-visible + span {
+  outline: 3px solid var(--wing);
+  outline-offset: 3px;
+}
+.button {
+  display: inline-block;
+  line-height: 28px;
+  padding-block: 8px;
+  position: relative;
+}
+.button input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  width: 100%;
+  cursor: pointer;
+}
+.button:focus-within {
+  outline: 3px solid var(--wing);
+}
+.pair {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.pair > span {
+  width: 5em;
+}
+fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+legend {
+  padding: 0;
+}
+.range,
+.cap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+input[type="range"] {
+  accent-color: var(--silk);
+  width: 180px;
+  height: 44px;
+}
+.loud {
+  width: 120px;
+  height: 8px;
+  border-radius: 4px;
+  background: #2f3554;
+  overflow: hidden;
+}
+.loud i {
+  display: block;
+  height: 100%;
+  background: var(--silk);
+  transform-origin: left;
+  transform: scaleX(var(--loud, 0));
+}
+.money {
+  font-size: 22px;
+  font-variant-numeric: tabular-nums;
+}
+.money span {
+  font-size: 15px;
+  color: var(--silk-dim);
+  margin-left: 1.2em;
+}
+details {
+  border-top: 1px solid #2f3554;
+  padding: 12px 0;
+}
+summary {
+  cursor: pointer;
+  line-height: 44px;
+}
+details form {
+  display: grid;
+  gap: 14px;
+  max-width: 460px;
+  padding: 8px 0 16px;
+}
